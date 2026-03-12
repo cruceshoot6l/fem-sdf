@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+build/
+dist/
+*.log
+manuscript/*.aux
+manuscript/*.bbl
+manuscript/*.blg
+manuscript/*.out
+manuscript/*.toc
+data/results/*
+!data/results/.gitkeep
